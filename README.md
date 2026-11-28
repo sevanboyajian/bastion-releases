@@ -42,11 +42,11 @@ Bastion checks this page once a day. When a new version is out, an
 **Update** button appears in the toolbar; click it, then **Install and
 restart**. Updates are signed: Bastion checks the signature and the download
 and refuses anything that doesn't match. Nothing installs without your
-click. You can turn the daily check off in ☰ Settings.
+click. You can turn the daily check off in ☰ → Settings.
 
 ## Report a problem
 
-In Bastion, open **☰ Settings → Send feedback** and describe what happened.
+In Bastion, open **☰ → Help → Send feedback** and describe what happened.
 Bastion fills in your version and settings; you can edit everything before
 it goes out. Then choose:
 
